@@ -1,4 +1,10 @@
-# Bordtennis Data
+# Table Tennis Data
+[[Paper]](https://arxiv.org/abs/2512.19327)
+
+Welcome to the ExtendedOpenTTGames repository. This repository contains our extension of the original OpenTTGames dataset, along with the original ball-position annotations (which remain unchanged). It also includes the code used to annotate video frames, should you wish to modify or extend it. Additionally, we provide scripts for generating dataset summaries and statistics.
+
+### Annotations
+
 The original OpenTTGames dataset includes information about ball bounces and net hits in table tennis recordings. This dataset expands on this by adding annotations of `stroke information` and `rally endings`. Each event is annotated on a single frame and saved to a JSON file. Each event is annotated on a single frame and stored in a JSON file, where the key represents the frame number and the value corresponds to the annotation label, as seen below:
 
 ```json
@@ -146,8 +152,7 @@ Depending on what label and in which video you want to inspect them, change the 
 
 
 ### Updating annotations
-You can update or add annotations with the script `annotate.py`.
-
+You can update or add annotations with the script `annotate.py`. Update the following variables to get started:
 ```code
 video = "test_1"
 LABEL_TO_SHOW = "left_net"
@@ -170,3 +175,7 @@ The following controls will prompt you the label. Either use a predefined label,
 This dataset comes **"as is"**, without express or implied warranty.  
 The **Extended OpenTTGames Dataset** is licensed under a  
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## Reference
+
+* [R Voeikov, et al. "TTNet: Real-time temporal and spatial video analysis of table tennis" (CVPR 2020)](https://arxiv.org/pdf/2004.09927.pdf)
