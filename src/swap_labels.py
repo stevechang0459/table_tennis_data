@@ -12,7 +12,7 @@ def swap_labels(data):
 # Train
 for i in range(1, 6):
     video = f"game_{i}"
-    json_path = f"../data/raw/train/{video}.json"
+    json_path = f"../data/raw/game_data/train/{video}.json"
     
     print(json_path)
     
@@ -27,7 +27,7 @@ for i in range(1, 6):
 # Test
 for i in range(1, 8):
     video = f"test_{i}"
-    json_path = f"../data/raw/test/{video}.json"
+    json_path = f"../data/raw/game_data/test/{video}.json"
     
     print(json_path)
     

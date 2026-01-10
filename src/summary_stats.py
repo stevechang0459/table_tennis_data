@@ -24,7 +24,7 @@ rally_endings = ["double_bounce", "miss_on_own_side", "_net", "not_hitting_ball"
 aggregated_counts_by_video = {}
 
 for video in range(1, videos + 1):
-    with open(f"../data/raw/{directory}/{subdirectory}{video}.json", "r") as f:
+    with open(f"../data/raw/game_data/{directory}/{subdirectory}{video}.json", "r") as f:
         data = json.load(f)
 
     labels = list(data.values())
@@ -61,7 +61,7 @@ for technique in techniques:
 # === PRINT TABLE 2: DETAILED FREQUENCIES (FOR A SINGLE VIDEO) ===
 video_to_print = 6  # Change this if you want a different video’s details
 
-with open(f"../data/raw/{directory}/{subdirectory}{video_to_print}.json", "r") as f:
+with open(f"../data/raw/game_data/{directory}/{subdirectory}{video_to_print}.json", "r") as f:
     data = json.load(f)
 
 detailed_counts = Counter(data.values())

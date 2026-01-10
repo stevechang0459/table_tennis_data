@@ -4,11 +4,11 @@ import os
 from maps import point_map, stroke_map, body_map, leg_map
 
 # Variables
-video = "game_2"
-label_of_interest = "double_bounce"
+video = "game_1"
+label_of_interest = "left_forehand_loop"
 
 directory = "train" if "game" in video else "test"
-json_path = f"../data/raw/{directory}/{video}.json"
+json_path = f"../data/raw/game_data/{directory}/{video}.json"
 video_path = f"../videos/{directory}/{video}.mp4"
 
 # Precompute indices for labels of interest

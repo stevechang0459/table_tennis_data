@@ -19,7 +19,7 @@ point_counts = {label: [0]*videos for label in point_labels}
 
 # Read JSONs
 for i in range(1, videos+1):
-    with open(f"../data/raw/{directory}/{subdirectory}{i}.json", "r") as f:
+    with open(f"../data/raw/game_data/{directory}/{subdirectory}{i}.json", "r") as f:
         data = json.load(f)
 
     for value in data.values():

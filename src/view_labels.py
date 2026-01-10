@@ -1,14 +1,14 @@
 import cv2
 import json
 
-video = "game_4"                        # Video name
-LABEL_TO_SHOW = "front_heavy"           # Label to view
+video = "game_1"                        # Video name
+LABEL_TO_SHOW = "left"           # Label to view
 PRECEEDING_FRAMES = 30                  # Number of frames before the label
 EXCEEDING_FRAMES = 0                    # Number of frames after the label
 
 # === Load data ===
 directory = "train" if "game" in video else "test"
-with open(f"../data/raw/{directory}/{video}.json", "r") as f:
+with open(f"../data/raw/game_data/{directory}/{video}.json", "r") as f:
     frame_labels = json.load(f)
 
 frame_labels = {int(k): v for k, v in frame_labels.items()}
